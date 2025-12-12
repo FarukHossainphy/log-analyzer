@@ -1,0 +1,9 @@
+INFO User logged in
+INFO File uploaded
+WARNING Disk space low
+ERROR Failed to save file
+INFO User logged out
+ERROR Network timeout
+INFO User logged in
+WARNING Memory usage high
+
